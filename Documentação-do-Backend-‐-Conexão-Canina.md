@@ -114,4 +114,5 @@ Com o banco de dados configurado e as dependências instaladas, você pode rodar
 dotnet run
 ````
 
-_(05/10/2024)_
+_(05/10/2024)_ 
+_João Veasey Pedro_
